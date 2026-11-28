@@ -31,6 +31,7 @@ frameworks, unless they ship a governance primitive worth using on its own.
 - [fail-closed-gate](https://github.com/yagebin79386/fail-closed-gate) — File-backed approval gates
   with an append-only decision ledger and fail-closed expiry: an unanswered request blocks, and the
   expired record deliberately names no decider.
+ - [Runledge](https://runledge.com) — Approval gate for AI agents: rules check each action before it runs, actions that trip a rule wait for human approval or are blocked, and every decision is written to a signed ledger the approver can later verify.
 
 ## Policy engines and guardrails
 
