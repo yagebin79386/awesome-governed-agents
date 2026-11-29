@@ -83,6 +83,8 @@ Whole systems built around the governance question rather than around the model.
   one-person companies, with a PR-gated evolver so self-modification stays reviewable.
 - [SoloDev](https://github.com/EolaFam1828/SoloDev) — AI-native DevOps platform aimed at solo builders
   and very small product teams.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) — Open-source (Apache-2.0) control plane for AI
+  agents on your own Kubernetes, with every conversation, tool call, log and cost recorded.
 
 ## Design notes
 
